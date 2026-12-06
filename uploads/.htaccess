@@ -1,0 +1,5 @@
+# Deny direct HTTP access to uploaded receipts; serve only via authenticated receipt.php
+Require all denied
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
